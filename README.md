@@ -1,6 +1,6 @@
 # Bonjour !
 
-Jeune ingénieur en en informatique et électronique des systèmes embarqués de Polytech Grenoble (promotion 2026). Fort intérêt pour les innovations technologiques et la recherche scientifique, je m’épanouis particulièrement dans les environnements stimulants qui exigent une forte capacité d’adaptation.
+Jeune ingénieur en informatique et électronique des systèmes embarqués de Polytech Grenoble (promotion 2026). Fort intérêt pour les innovations technologiques et la recherche scientifique, je m’épanouis particulièrement dans les environnements stimulants qui exigent une forte capacité d’adaptation.
 
 ## Projets
 
