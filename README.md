@@ -10,6 +10,8 @@ Projet réalisé en équipe de 4 dans le cadre de ma formation d'ingénieur à P
 
 Développement d'une solution de course d'orientation combinant des balises embarquées, la technologie LoRa et une application web pour le suivi des participants.
 
+Je suis responsable de la partie balise de ce projet où j'ai conçu un PCB.
+
 **Fonctionnalités principales :**
 - Communication sans fil longue portée via LoRa.
 - Identification des participants par badge NFC.
